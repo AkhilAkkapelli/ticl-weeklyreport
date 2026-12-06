@@ -401,3 +401,26 @@ th, td.num, td.id { white-space: normal; }
 .sec .go { display: inline-block; margin: 2px 20px 0; padding: 6px 14px; border-radius: 8px; font-weight: 600; font-size: .9rem;
   text-decoration: none; color: var(--card); background: var(--c); }
 .sec .go:hover { filter: brightness(1.08); }
+.reports { display: grid; gap: 12px; max-width: 780px; }
+.rcard { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: center; padding: 18px 22px;
+  background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--c1); border-radius: 12px;
+  color: var(--fg); text-decoration: none; transition: box-shadow .15s ease, transform .15s ease; }
+.rcard:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-2px); }
+.rcard .rdate { font-size: 1.15rem; font-weight: 700; color: var(--c1); }
+.rcard .rsum { grid-column: 1; color: var(--muted); font-size: .95rem; }
+.rcard .rgo { grid-column: 2; grid-row: 1 / span 2; font-weight: 600; color: var(--c1); white-space: nowrap; }
+.work { display: grid; gap: 14px; }
+.wcard { --c: var(--c1); display: flex; gap: 16px; align-items: center; padding: 18px 22px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 14px; color: var(--fg); text-decoration: none;
+  background-image: linear-gradient(90deg, color-mix(in srgb, var(--c) 9%, transparent), transparent 45%);
+  transition: box-shadow .15s ease, transform .15s ease; }
+.wcard.c2 { --c: var(--c2); }
+.wcard:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-2px); }
+.wcard .snum { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--c); color: var(--card); font-weight: 700; font-size: 1.05rem; }
+.wcard .wb { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.wcard .hk { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c); }
+.wcard .wt { font-size: 1.12rem; font-weight: 650; }
+.wcard .ws { color: var(--muted); font-size: .94rem; }
+.wcard .wgo { flex: none; font-size: 1.4rem; color: var(--c); transition: transform .15s ease; }
+.wcard:hover .wgo { transform: translateX(4px); }
