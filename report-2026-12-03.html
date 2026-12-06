@@ -7,35 +7,55 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><div class="in"><a class="brand" href="index.html">Weekly work report</a>
-<nav><a href="harness.html">Previous vs current harness</a> <a href="todo.html">To do</a></nav></div></header>
+<header class="top"><div class="in"><span class="brandbox"><a class="brand" href="index.html">Weekly work report</a><a class="bdate on" href="report-2026-12-03.html">3 December 2026</a></span>
+<nav><a href="harness.html">Previous vs current harness</a> <a href="gb10.html">GB10 vs H200</a> <a href="mxp.html">Mixed-precision results</a> <a href="dense.html">Dense results</a> <a href="todo.html">To do</a></nav></div></header>
 <main>
 <section class="hero">
-<p class="eyebrow">Week of 3 December 2026</p>
+<p class="eyebrow">TICL</p>
 <h1>Weekly work report</h1>
+<p class="hdate">3 December 2026</p>
 </section>
 
 <div class="stats">
 <div class="stat s1"><span class="si">&#9881;</span><span class="sv">11</span><span class="sl">harness changes</span></div>
+<div class="stat s3"><span class="si">&#9650;</span><span class="sv">6+6</span><span class="sl">routines benchmarked, dense + mixed precision</span></div>
 <div class="stat s2"><span class="si">&#9776;</span><span class="sv">9</span><span class="sl">to-dos</span></div>
-<div class="stat s3"><span class="si">&#9200;</span><span class="sv">4</span><span class="sl">due Mon 7 Dec</span></div>
 <div class="stat s4"><span class="si">&#9679;</span><span class="sv">8<small>/31</small></span><span class="sl">SC26 recorded</span><span class="sbar"><span style="width:25.8%"></span></span></div>
 </div>
 
 <div class="work">
 <a class="wcard c1" href="harness.html">
 <span class="snum">1</span>
-<span class="wb"><span class="hk">Benchmarks</span><span class="wt">Previous vs current harness</span>
-<span class="ws">Compared the previous benchmark scripts with the current harness: 11 differences, each explained with the code on both sides.</span></span>
+<span class="wb"><span class="hk">Harness</span><span class="wt">Previous vs current harness</span>
+<span class="ws">Improved the benchmark harness with 11 changes over the previous scripts.</span></span>
+<span class="wgo">&rarr;</span>
+</a>
+<a class="wcard c1" href="gb10.html">
+<span class="snum">2</span>
+<span class="wb"><span class="hk">GB10 vs H200</span><span class="wt">GB10 vs H200</span>
+<span class="ws">Compared the mixed-precision results of the live NextLA code (commit 6eea853) on the GB10 (DGX Spark) with the Euro-Par 2026 paper&rsquo;s and the ISC WHPC poster&rsquo;s results on the H200.</span></span>
+<span class="wgo">&rarr;</span>
+</a>
+<a class="wcard c4" href="mxp.html">
+<span class="snum">3</span>
+<span class="wb"><span class="hk">Mixed precision</span><span class="wt">Mixed-precision results</span>
+<span class="ws">Benchmarked the mixed-precision versions of 6 routines of 5 NextLA branches on the DGX Spark.</span></span>
+<span class="wgo">&rarr;</span>
+</a>
+<a class="wcard c3" href="dense.html">
+<span class="snum">4</span>
+<span class="wb"><span class="hk">Dense</span><span class="wt">Dense results</span>
+<span class="ws">Benchmarked 6 dense routines of 5 NextLA branches on the DGX Spark.</span></span>
 <span class="wgo">&rarr;</span>
 </a>
 <a class="wcard c2" href="todo.html">
-<span class="snum">2</span>
-<span class="wb"><span class="hk">Next steps</span><span class="wt">To do</span>
-<span class="ws">9 next steps, 4 due Mon 7 Dec: team access to the DGX Sparks, the logo and README for the GitHub organisation, and a cluster check of Dagger.jl with NextLA.</span></span>
+<span class="snum">5</span>
+<span class="wb"><span class="hk">To do</span><span class="wt">To do</span>
+<span class="ws">9 to-dos, including DGX access for the team, the NextLA logo and README for the GitHub organisation, and checking Dagger.jl with NextLA on the DGX cluster.</span></span>
 <span class="wgo">&rarr;</span>
 </a>
 </div>
 </main>
+<footer class="site">Akhil Akkapelli</footer>
 </body>
 </html>
