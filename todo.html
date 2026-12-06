@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To do</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="index.html">Weekly work report</a>
+<nav><a href="harness.html">Previous vs current harness</a> <a class="on" href="todo.html">To do</a></nav></div></header>
+<main>
+<h1>To do</h1>
+<div class="todos">
+<div class="todo"><span class="tn">1</span><div class="tm"><div class="th"><span class="tt">DGX access for the whole team</span><span class="due">Mon 7 Dec</span></div>
+<ul class="tbody">
+<li>Create a username for each team member on every DGX Spark</li>
+<li>Write a web page with instructions for accessing them</li>
+</ul></div></div>
+<div class="todo"><span class="tn">2</span><div class="tm"><div class="th"><span class="tt">NextLA logo</span><span class="due">Mon 7 Dec</span></div>
+<ul class="tbody">
+<li>Create a logo for NextLinearAlgebra for the GitHub organisation page</li>
+</ul></div></div>
+<div class="todo"><span class="tn">3</span><div class="tm"><div class="th"><span class="tt">README for the NextLinearAlgebra GitHub organisation</span><span class="due">Mon 7 Dec</span></div>
+<ul class="tbody">
+<li>Write a README for the NextLinearAlgebra GitHub organisation page</li>
+</ul></div></div>
+<div class="todo"><span class="tn">4</span><div class="tm"><div class="th"><span class="tt">Verify Dagger.jl and NextLA on the DGX cluster</span><span class="due">Mon 7 Dec</span></div>
+<ul class="tbody">
+<li>Run Dagger.jl and NextLA on the DGX cluster</li>
+<li>Check that Dagger.jl communicates over RDMA, not TCP, and that its Gantt plot shows it using all the GPUs</li>
+<li>Check Dagger.jl and NextLA explicit transfers</li>
+</ul></div></div>
+<div class="todo"><span class="tn">5</span><div class="tm"><div class="th"><span class="tt">NextLA layer stack</span><span class="due">Fri 11 Dec</span></div>
+<ul class="tbody">
+<li>Revise the NextLA layer stack in the next meeting</li>
+</ul></div></div>
+<div class="todo"><span class="tn">6</span><div class="tm"><div class="th"><span class="tt">SC26 tutorial recordings</span><span class="due">Thu 31 Dec</span></div>
+<ul class="tbody">
+<li>Record all SC26 tutorials</li>
+</ul>
+<div class="prog"><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="31" aria-valuenow="8"><span style="width:25.8%"></span></div><span class="pl">8 of 31 recorded</span></div>
+<details class="tlist"><summary>Tutorials</summary>
+<h4>Recorded <span class="pl">8</span></h4>
+<ul class="tut">
+<li class="done">A Tutorial for Kokkos: Performance Portability for C++ Applications and Libraries</li>
+<li class="done">Accelerated Quantum Supercomputing: Hands-On Quantum-Classical Hybrid Workflows</li>
+<li class="done">Core-Level Performance Engineering</li>
+<li class="done">Efficient Distributed GPU Programming for Exascale</li>
+<li class="done">Introduction to MLIR</li>
+<li class="done">Advanced MPI Programming</li>
+<li class="done">Programming Novel AI Accelerators for Scientific Computing</li>
+<li class="done">Navigating Mixed-Precision: Floating-Point Error Profiling</li>
+</ul>
+<h4>Recording now <span class="pl">1</span></h4>
+<ul class="tut">
+<li class="rec">Julia for High Performance Computing</li>
+</ul>
+<h4>Not recorded yet <span class="pl">22</span></h4>
+<p class="tnote">In the order they will be recorded.</p>
+<ul class="tut">
+<li class="pend">Connecting the Quantum and HPC Communities</li>
+<li class="pend">Workload-Manager-Agnostic QPU Integration with QRMI</li>
+<li class="pend">Programming Your GPU with OpenMP: A &quot;Hands-On&quot; Introduction</li>
+<li class="pend">Parallel Computing 101</li>
+<li class="pend">Leveraging and Evaluating LLMs for Scientific Computing</li>
+<li class="pend">Performance Tuning with the Roofline Model on GPUs, APUs, and CPUs</li>
+<li class="pend">Rigorous Evaluation of LLM Components in HPC Research</li>
+<li class="pend">Understanding Communication Performance in Large-Scale Codes</li>
+<li class="pend">Principles and Practice of High-Performance AI Training and Inference</li>
+<li class="pend">Compression for AI and Scientific Data</li>
+<li class="pend">Deep Learning at Scale: Engineering High-Resolution Scientific AI Models</li>
+<li class="pend">Flux: Workload Management for HPC and AI/ML Simulation in Cloud</li>
+<li class="pend">High-Performance and Smart-Networking Technologies for HPC and AI</li>
+<li class="pend">In-Network Computing with SmartNICs for HPC Applications</li>
+<li class="pend">Using Containers To Accelerate HPC</li>
+<li class="pend">Building Scalable Agentic Systems for Science (Academy)</li>
+<li class="pend">Reproducible Benchmarking for HPC Applications</li>
+<li class="pend">Accelerating and Scaling Python for HPC</li>
+<li class="pend">Managing HPC Software Complexity with Spack</li>
+<li class="pend">Mastering OpenMP Tasking: From Start to Free-Agent Tasks</li>
+<li class="pend">Modern High-Performance I/O: Leveraging Files and Objects</li>
+<li class="pend">Taming AI Storage Systems</li>
+</ul>
+</details></div></div>
+<div class="todo"><span class="tn">7</span><div class="tm"><div class="th"><span class="tt">Job scheduler for the DGX cluster (Slurm)</span><span class="due">Fri 11 Dec</span></div>
+<ul class="tbody">
+<li>Decide with the team whether to use Slurm to share the Sparks' GPUs</li>
+<li>If yes: install it on every Spark, give each team member an account that can submit jobs, and run a few example multi-node GPU jobs to check it works</li>
+</ul></div></div>
+<div class="todo"><span class="tn">8</span><div class="tm"><div class="th"><span class="tt">Self-hosted team chat (Zulip)</span><span class="due">Fri 11 Dec</span></div>
+<ul class="tbody">
+<li>Run a local chat server, so our messages and files stay local and it is free</li>
+<li>Confirm, if yes decide where it runs</li>
+</ul>
+<details class="tlist"><summary>More</summary>
+<ul class="tbody">
+<li>Used by open-source communities such as Lean, MLIR (LLVM) and Rust</li>
+<li>Needs about 1 CPU core, 2 GB of RAM (plus 2 GB swap) and 10 GB of disk for around 10&ndash;25 users</li>
+</ul>
+</details></div></div>
+<div class="todo"><span class="tn">9</span><div class="tm"><div class="th"><span class="tt">Shared storage for the DGX cluster (NFS over RDMA)</span><span class="due">Fri 11 Dec</span></div>
+<ul class="tbody">
+<li>Export one NFS share from a single Spark and mount it at the same path on every Spark, so all of them see the same files</li>
+<li>Mount it over RDMA instead of TCP, and check that it really is using RDMA</li>
+</ul></div></div>
+</div>
+</main>
+</body>
+</html>

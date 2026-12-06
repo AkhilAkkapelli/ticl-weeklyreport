@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly work report</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="index.html">Weekly work report</a>
+<nav><a href="harness.html">Previous vs current harness</a> <a href="todo.html">To do</a></nav></div></header>
+<main>
+<section class="hero">
+<p class="eyebrow">Week of 3 December 2026</p>
+<h1>Weekly work report</h1>
+<div class="chips"><span>Benchmarks</span><span>Cluster</span><span>Outreach</span></div>
+</section>
+
+<div class="stats">
+<div class="stat s1"><span class="si">&#9881;</span><span class="sv">11</span><span class="sl">harness changes</span></div>
+<div class="stat s2"><span class="si">&#9776;</span><span class="sv">9</span><span class="sl">to-dos</span></div>
+<div class="stat s3"><span class="si">&#9200;</span><span class="sv">4</span><span class="sl">due Mon 7 Dec</span></div>
+<div class="stat s4"><span class="si">&#9679;</span><span class="sv">8<small>/31</small></span><span class="sl">SC26 recorded</span><span class="sbar"><span style="width:25.8%"></span></span></div>
+</div>
+
+<div class="sections">
+<section class="sec c1">
+<div class="sh"><span class="snum">1</span><div><p class="hk">Benchmarks</p><h2>Previous vs current harness</h2></div></div>
+<ul class="dl">
+<li><a href="harness.html#h1"><span class="n">H1</span>Wait for the whole GPU before stopping the clock</a></li>
+<li><a href="harness.html#h2"><span class="n">H2</span>Time the mixed LU container build, as for the other routines</a></li>
+<li><a href="harness.html#h3"><span class="n">H3</span>Paper's 54 setups by default; BENCH_SET=full adds the previous scripts' other 58 (112 in all)</a></li>
+<li><a href="harness.html#h4"><span class="n">H4</span>16K, 32K, 64K by default, all previous sizes with BENCH_SET=full</a></li>
+<li><a href="harness.html#h5"><span class="n">H5</span>GEMM test matrices from randn·0.1</a></li>
+<li><a href="harness.html#h6"><span class="n">H6</span>Scale TRSM, TRMM and LU inputs into Float16 range</a></li>
+<li><a href="harness.html#h7"><span class="n">H7</span>5 timed calls, or 3 when a call takes over 10 s</a></li>
+<li><a href="harness.html#h8"><span class="n">H8</span>Check accuracy in the same run</a></li>
+<li><a href="harness.html#h9"><span class="n">H9</span>Cap memory and time, record failures and carry on</a></li>
+<li><a href="harness.html#h10"><span class="n">H10</span>Load each version of the code through an adapter</a></li>
+<li><a href="harness.html#alpha"><span class="n">&alpha;</span>Alpha = 0.5 in TRSM and TRMM</a></li>
+</ul>
+<a class="go" href="harness.html">Open &rarr;</a>
+</section>
+
+<section class="sec c2">
+<div class="sh"><span class="snum">2</span><div><p class="hk">Next steps</p><h2>To do</h2></div></div>
+<ul class="tl">
+<li><span class="n">1</span><span class="t">DGX access for the whole team</span><span class="d soon">Mon 7 Dec</span></li>
+<li><span class="n">2</span><span class="t">NextLA logo</span><span class="d soon">Mon 7 Dec</span></li>
+<li><span class="n">3</span><span class="t">README for the NextLinearAlgebra GitHub organisation</span><span class="d soon">Mon 7 Dec</span></li>
+<li><span class="n">4</span><span class="t">Verify Dagger.jl and NextLA on the DGX cluster</span><span class="d soon">Mon 7 Dec</span></li>
+<li><span class="n">5</span><span class="t">NextLA layer stack</span><span class="d">Fri 11 Dec</span></li>
+<li><span class="n">6</span><span class="t">SC26 tutorial recordings</span><span class="d">Thu 31 Dec</span></li>
+<li><span class="n">7</span><span class="t">Job scheduler for the DGX cluster (Slurm)</span><span class="d">Fri 11 Dec</span></li>
+<li><span class="n">8</span><span class="t">Self-hosted team chat (Zulip)</span><span class="d">Fri 11 Dec</span></li>
+<li><span class="n">9</span><span class="t">Shared storage for the DGX cluster (NFS over RDMA)</span><span class="d">Fri 11 Dec</span></li>
+</ul>
+<a class="go" href="todo.html">Open &rarr;</a>
+</section>
+</div>
+</main>
+</body>
+</html>
